@@ -1,0 +1,220 @@
+body {
+  font-family: 'Kanit', sans-serif;
+  margin: 0;
+  background: #fff1f9;
+  color: #333;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.2rem;
+  color: #d63384;
+  margin-bottom: 0.5rem;
+}
+
+.note {
+  color: #777;
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+}
+
+.warning {
+  color: #c82333;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+  font-weight: bold;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 15px;
+  justify-items: center;
+  margin-bottom: 3rem;
+}
+
+.card {
+  position: relative;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 130px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+}
+
+.tag.size {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  background: #f8d7ff;
+  color: #6f42c1;
+  font-size: 0.75rem;
+  padding: 2px 6px;
+  border-radius: 10px;
+}
+
+.card-title {
+  margin: 0.5rem 0 0.2rem;
+  font-size: 0.9rem;
+}
+
+.info {
+  padding: 0.3rem;
+  text-align: center;
+}
+
+.price {
+  font-weight: bold;
+  color: #555;
+  margin: 0.3rem 0;
+  font-size: 0.9rem;
+}
+
+.status {
+  font-size: 0.75rem;
+  padding: 2px 6px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+.green {
+  background-color: #d1f7d6;
+  color: #218838;
+}
+
+.red {
+  background-color: #f8d7da;
+  color: #b02a37;
+}
+
+.social-buttons {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.fb-btn { background-color: #1877f2; }
+.fb-btn:hover { background-color: #145dbf; }
+
+.line-btn { background-color: #00c300; }
+.line-btn:hover { background-color: #019800; }
+
+.ig-btn {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+}
+.ig-btn:hover {
+  filter: brightness(1.1);
+}
+
+.social-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
+.rules-box {
+  background: #fff;
+  border-radius: 20px;
+  padding: 2rem;
+  margin: 3rem auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+  max-width: 950px;
+  color: #444;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+.rules-box h2 {
+  color: #d63384;
+  font-size: 1.8rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.rules-box .subhead {
+  color: #777;
+  text-align: center;
+  font-size: 1rem;
+  margin-bottom: 2.2rem;
+  font-style: italic;
+}
+
+.rule-section {
+  margin-bottom: 2rem;
+  border-left: 4px solid #f3b6d1;
+  padding-left: 1rem;
+  background: #fff4fa;
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  text-align: left;
+}
+
+.rule-section h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+  color: #b03060;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.rule-section ul {
+  padding-left: 1.2rem;
+  margin: 0;
+}
+
+.rule-section ul li {
+  margin-bottom: 0.6rem;
+  position: relative;
+}
+
+.rule-section ul li::marker {
+  content: "🌸 ";
+}
+
+@media (max-width: 768px) {
+  .rules-box {
+    padding: 1.5rem;
+    font-size: 0.95rem;
+  }
+
+  .rules-box h2 {
+    font-size: 1.5rem;
+  }
+
+  .rule-section {
+    padding: 1rem;
+  }
+}
